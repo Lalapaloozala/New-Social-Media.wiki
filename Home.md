@@ -1,1 +1,1 @@
-Welcome to the New-Social-Media wiki!
+1. create their profile
